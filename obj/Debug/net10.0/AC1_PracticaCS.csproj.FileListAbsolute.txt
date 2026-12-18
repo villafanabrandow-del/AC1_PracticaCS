@@ -1,0 +1,14 @@
+C:\Users\villa\Downloads\AC1_PracticaCS\bin\Debug\net10.0\AC1_PracticaCS.exe
+C:\Users\villa\Downloads\AC1_PracticaCS\bin\Debug\net10.0\AC1_PracticaCS.deps.json
+C:\Users\villa\Downloads\AC1_PracticaCS\bin\Debug\net10.0\AC1_PracticaCS.runtimeconfig.json
+C:\Users\villa\Downloads\AC1_PracticaCS\bin\Debug\net10.0\AC1_PracticaCS.dll
+C:\Users\villa\Downloads\AC1_PracticaCS\bin\Debug\net10.0\AC1_PracticaCS.pdb
+C:\Users\villa\Downloads\AC1_PracticaCS\obj\Debug\net10.0\AC1_PracticaCS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\villa\Downloads\AC1_PracticaCS\obj\Debug\net10.0\AC1_PracticaCS.AssemblyInfoInputs.cache
+C:\Users\villa\Downloads\AC1_PracticaCS\obj\Debug\net10.0\AC1_PracticaCS.AssemblyInfo.cs
+C:\Users\villa\Downloads\AC1_PracticaCS\obj\Debug\net10.0\AC1_PracticaCS.csproj.CoreCompileInputs.cache
+C:\Users\villa\Downloads\AC1_PracticaCS\obj\Debug\net10.0\AC1_PracticaCS.dll
+C:\Users\villa\Downloads\AC1_PracticaCS\obj\Debug\net10.0\refint\AC1_PracticaCS.dll
+C:\Users\villa\Downloads\AC1_PracticaCS\obj\Debug\net10.0\AC1_PracticaCS.pdb
+C:\Users\villa\Downloads\AC1_PracticaCS\obj\Debug\net10.0\AC1_PracticaCS.genruntimeconfig.cache
+C:\Users\villa\Downloads\AC1_PracticaCS\obj\Debug\net10.0\ref\AC1_PracticaCS.dll
